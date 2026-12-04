@@ -1,0 +1,103 @@
+// Frases adicionales (se suman a las de frases.js). Al final, todas las listas se igualan
+// al mismo largo para que ningun tono repita antes que los demas.
+FRASES.animo.push(
+"Empieza feo, pero empieza.","Hoy no tienes que ganar, solo avanzar un poco.","Lo que hoy pesa, mañana lo cuentas como anécdota.","Tu ritmo también llega.","Un paso torpe sigue siendo un paso.",
+"No necesitas el plan completo, solo el primer paso.","Si te trabas, cambia de ángulo, no de meta.","Eres más resistente de lo que tu cansancio dice.","Hoy puedes con una cosa. Escoge cuál.","Lo hecho a medias también cuenta.",
+"Lo difícil se vuelve normal cuando insistes un poco.","Date crédito por lo que ya lograste esta semana.","El miedo suele ser más ruidoso que el problema.","Hoy intenta algo pequeño que te dé orgullo.","No estás atrasada, estás en tu propio camino.",
+"Si hoy salió regular, mañana tienes otra tirada.","Haz lo que puedas con lo que tienes, eso es mucho.","Tu versión cansada igual saca cosas adelante.","Un problema grande se desarma en pasos chicos.","Pregúntate qué haría tu yo valiente, y haz la mitad.",
+"Los días torcidos también terminan.","Nadie nace sabiendo, tú ya vas aprendiendo.","Prueba, falla, ajusta. Así se hace todo.","Eso que postergas probablemente toma diez minutos.","Hoy te toca confiar un poco más en ti.",
+"Lo que cuesta hoy te va a sostener mañana.","Te falta menos de lo que parece.","Está bien pedir tiempo, no hace falta pedir perdón por tenerlo.","Hoy hazlo a tu manera, que es buena.","Si te sientes pequeña, recuerda lo grande que ya fuiste.",
+"No es debilidad parar un momento.","El primer intento nunca es el definitivo.","Tus ideas merecen salir de tu cabeza.","Haz una lista corta. Tacha una. Listo, ya avanzaste.","Lo importante de hoy cabe en tres cosas, o menos.",
+"Que te cueste no significa que lo hagas mal.","Tu futura tú te lo va a agradecer.","Respira, ordena una cosa, sigue.","Hoy puede ser el día en que no te rindes.","Más vale lenta y tú, que rápida y agotada.",
+"Tu constancia hace más ruido que tus dudas.","No necesitas ganas, necesitas empezar.","Lo imperfecto terminado le gana a lo perfecto pendiente.","Tienes más recursos de los que usas.","Un mal momento no es un mal día.",
+"Hoy estás haciendo más de lo que notas.","Cree en tu criterio, casi siempre acierta.","Haz una cosa por ti antes de las cinco.","No todo es urgente, pero tú sí eres importante.","Aprende a decir no sin dar explicaciones largas.",
+"Hoy toca enfrentarlo con calma y con ganas.","Un obstáculo es un rompecabezas con mala presentación.","Celebra lo chiquito. Se acumula.","Esa conversación pendiente sale mejor de lo que imaginas.","Si hoy te cuesta, no te juzgues; ajusta la carga.",
+"Eres buena para resolver, aunque hoy no lo sientas.","Hoy sigue siendo tuyo, aún queda tiempo.","Tus errores de hoy son el manual de mañana.","No tienes que ser la mejor, solo seguir apareciendo.","Dormir bien también es productividad.",
+"Una pausa a tiempo salva una tarde entera.","Hoy puedes rehacer cualquier cosa que no salió.","Lo que sientes importa; lo que haces también. Equilibra.","Sé tu propia aliada hoy.","No hay prisa por tenerlo todo resuelto.",
+"Cada intento te acerca, aunque no lo notes.","Si pesa, divídelo.","Pide ayuda con la misma naturalidad con que la darías.","Hoy puedes elegir la opción que te cuide.","Lo mejor suele pasar justo después de casi rendirse.",
+"Confía en tu instinto, ya te sacó de peores.","El mundo necesita lo que tú haces a tu modo.","Quítate la presión de ser perfecta y quédate con la de ser tú.","Un día difícil no cambia lo mucho que vales.","Cada vez te cuesta menos de lo que te costó antes.",
+"Hoy cumple con lo mínimo y celébralo.","Mereces el mismo apoyo que das.","Si algo no sale, sale distinto, y a veces mejor.","Mírate como te mira quien te quiere.","Eres capaz de aprender lo que te propongas.",
+"Tu energía vuelve cuando la tratas bien.","Un buen descanso vale como una buena idea.","No tienes que justificar tu ritmo.","Dale una oportunidad a lo que te asusta.","Hoy es un buen momento para sorprenderte.",
+"Empezar a medias ya es empezar.","Cuando dudes, haz la parte que sí sabes.","Lo que hoy te toca cargar lo vas a poder soltar pronto.","Tienes derecho a cambiar de plan.","Que la duda no te quite el paso.",
+"Algún día mirarás esto como cosa superada.","Tu esfuerzo no desaparece aunque nadie lo vea.","Pocas personas aguantan tanto con tan buen humor.","Haz primero una cosa difícil y el resto baja.","Todo sale mejor con la mente descansada.",
+"Lo que hoy es incómodo mañana es costumbre.","Si no sabes cómo, empieza por preguntar.","Hay fuerza en bajar el ritmo para no caerte.","Un poquito más. Después descansas.","Dale una oportunidad a tu mejor versión de hoy.",
+"Tu intuición lleva años acertando.","No eres tu peor día.","Algunas victorias consisten en aparecer.","Lo que hagas hoy cuenta, aunque sea pequeño.","Después de esto viene algo más ligero.",
+"Date permiso de hacerlo regular y seguir.","Hoy ya hiciste más de lo que te reconoces."
+);
+FRASES.carino.push(
+"Me gusta que duermas sin pedir permiso.","Tu espontaneidad hace mis planes más interesantes.","Pienso en ti más de lo que me atrevo a decir.","Eres mi parte favorita de los días normales.","Contigo, hasta esperar es mejor.",
+"Gracias por ser como eres, sin versión editada.","Me haces reír sin intentarlo.","Qué bueno que existas tal cual.","Hoy vine a recordarte que te quiero con ganas.","Si hay algo bueno en mi semana, probablemente fuiste tú.",
+"Eres de esas personas que mejoran un lugar al entrar.","Me encanta lo que se te ocurre de la nada.","Cuenta conmigo, incluso en tus días raros.","Contigo no me aburro ni en lo aburrido.","Me gusta tu forma de decidir sobre la marcha.",
+"Tengo un lugar en la fila de tus abrazos, ¿verdad?","Te elijo en versión despeinada también.","Gracias por ser mi pausa favorita.","Hay chistes que solo nosotros entendemos, y me encantan.","Qué privilegio ser parte de tus días.",
+"Me haces querer ser un poco mejor.","Hoy el plan es quererte, el resto es opcional.","Estás en mis pensamientos sin hacer ruido.","Eres lo más lindo de mi rutina.","Me gusta cómo te acomodas en el mundo.",
+"No sé cómo lo haces, pero todo pesa menos contigo.","Tu risa es mi sonido favorito.","Te guardo los mejores momentos aunque no te avise.","Qué suerte tengo de tener tu confianza.","Gracias por las pequeñas cosas que haces y no cuentas.",
+"Contigo, el tiempo se va rápido y bien.","Me gusta ser tu compañero en lo importante y en lo tonto.","Si el mundo se complica, nos complicamos juntos.","Tus ocurrencias ya son parte de mi paisaje.","Eres un buen lugar donde descansar.",
+"Que existas ya mejora el panorama.","Hoy me acordé de algo tuyo y sonreí solo.","Me encanta que no necesites explicarte para que te entienda.","Contigo todo plan improvisado sale bien.","Gracias por tu paciencia conmigo.",
+"Eres mi persona favorita para hablar de nada.","Me tienes de tu lado, pase lo que pase.","Te quiero cuando eres intensa y cuando eres tranquila.","Me gusta imaginar nuestras tardes sin prisa.","Tengo ganas de verte hasta cuando te acabo de ver.",
+"Eres mi motivo para salir temprano de todo.","Contigo hasta el lunes se defiende.","Me inspira cómo vives a tu manera.","Siempre tienes algo que me hace pensar.","Qué bueno que coincidimos en esta vida.",
+"Eres mi tipo de caos favorito.","Hoy le pido al día que te trate bien.","Gracias por tu forma de cuidarme, tan tuya.","Guardo tus mensajes como pequeños tesoros.","Contigo todo tiene más color, hasta este ramo.",
+"No hay prisa, ya somos buenos juntos.","Me haces sentir en casa sin decir nada.","Me gusta lo que eres cuando nadie te mira.","Si pudiera elegir mi compañía, ya sabes a quién.","Eres la razón de varias de mis sonrisas tontas.",
+"Qué bueno es tenerte en mi lado del mundo.","Cada día contigo aprendo algo de ti.","Hoy te mando un abrazo con retraso.","Eres mi mejor casualidad.","Me encanta lo fácil que es quererte.",
+"Me haces sentir visto, y eso es mucho.","Tu manera de ver las cosas me cambia el día.","Contigo la vida se siente más ligera.","Gracias por reírte de mis chistes malos.","Eres un buen recuerdo todavía por suceder.",
+"Me gustas hasta cuando te enojas con cariño.","Cuando te digo que pienso en ti, es en serio.","Te prefiero antes que a una siesta, y ya es decir.","Eres mi lugar seguro y mi aventura al mismo tiempo.","Quedarme contigo es mi plan preferido.",
+"Tu forma de ser me hace querer cuidarte.","Qué lindo es verte feliz.","Gracias por cada vez que me elegiste.","Me haces querer quedarme un rato más.","Eres lo mejor de ayer, de hoy y del mañana que viene.",
+"Qué rico es tenerte cerca, aunque sea por mensaje.","Contigo todo cabe: la risa, el silencio y el sueño.","Hoy te quiero un poquito más que ayer, como siempre.","Me emociona lo que nos falta por vivir.","Eres de las pocas cosas que no me cansan.",
+"Gracias por no tener miedo de ser tú.","Contigo la espera vale la pena.","Me gusta cómo suena tu nombre en mi cabeza.","Cuando estás cerca, el ruido baja.","No sé qué haría sin tus ocurrencias.",
+"Haces fácil lo que a otros les cuesta: querer.","Eres mi sorpresa favorita de cada semana.","Gracias por darme tu tiempo, que vale oro.","Contigo hasta la rutina cambia de color.","Qué bonito es tener a alguien a quien extrañar.",
+"Me gusta lo bien que nos entendemos sin hablar.","Tus abrazos arreglan más cosas que mis palabras.","No te lo digo siempre, pero te lo pienso siempre.","Eres mi compañera de las mejores ideas raras.","Cada rato contigo vale doble.",
+"Me dan ganas de inventarte un feriado.","Contigo aprendí que querer también es escuchar.","Qué lindo que me dejes ser parte de tu vida.","Eres lo que quiero ver al final del día.","Gracias por hacer que todo sea menos solitario.",
+"Hoy te debo un abrazo largo, ya lo sabes.","Qué bien se siente ser tu persona.","Si me ven sonreír solo, probablemente pensaba en ti."
+);
+FRASES.calma.push(
+"Suelta la mandíbula. Ya está.","Hoy no es el día para apurarse.","Una cosa a la vez, y respirando.","Mira lejos un momento, deja descansar la vista.","Está permitido quedarse un rato sin hacer nada.",
+"Háblate más bajito hoy.","El cuerpo sabe descansar si lo dejas.","Cierra una pestaña. Cierra otra. Respira.","Hoy basta con estar.","Nada se rompe si te tomas diez minutos.",
+"Escucha tu respiración una vez, completa.","Toma agua despacio, como si fuera lo único que hay que hacer.","Descansar no se gana, se permite.","Hay tardes que solo sirven para quedarse quieta.","Aleja el celular y mira el techo un rato.",
+"El ruido de fuera no tiene que entrar.","Camina más lento que de costumbre.","Lo que no hiciste hoy no desaparece, espera con paciencia.","Un baño largo también es plan.","Hoy tu única meta es sentirte un poco mejor.",
+"Abre una ventana, deja entrar aire.","No te exijas opinión sobre todo.","Un respiro a tiempo evita tres suspiros después.","Pon tu música más tranquila y deja que suene.","El día también se puede doblar y guardar.",
+"Cada cosa tiene su hora, y no es ahorita.","No contestes con prisa lo que puede esperar.","Sentarse sin pantalla también es descanso.","Haz de tu cuarto un refugio un rato.","No hay que llenar todos los silencios.",
+"Apaga la luz fuerte y deja la suave.","Mira cómo se mueven las nubes, sin pensar.","Dormir cuando el cuerpo lo pide es sabiduría.","Date una tregua con lo que no pudiste.","No es tarde, es tu hora.",
+"Menos pasos hoy, más aire.","Algo calentito, sin apuro.","El silencio también te cuida.","Estírate como un gato, sin culpa.","Nada urgente hoy merece tu paz.",
+"Respira como en vacaciones.","Que el día pase sin que tengas que alcanzarlo.","Quédate en este momento, que es cómodo.","El cuerpo cansado también merece cariño.","Sentarte a mirar la tarde es un gran plan.",
+"Hoy elige lo suave.","Lo que importa cabe en una respiración.","Hay días que se hacen livianos yendo lento.","Apaga el modo alerta, solo un rato.","Mira algo bonito y quédate ahí.",
+"Que nada te apure las ganas de descansar.","Todo ruido baja si le bajas el volumen.","Abraza una almohada, que se la tiene bien ganada.","Los pensamientos pasan, tú te quedas.","Date un tiempo sin metas, solo existir.",
+"Hoy puedes ir en piloto automático, sin culpa.","Cobíjate un poco más. Ya habrá tiempo de levantarse.","Descansa la cabeza como descansas los pies.","No te exijas calma, solo regálatela.","Una sola respiración profunda ya cambia el rato.",
+"Se vale hacer pausa, incluso en lo bueno.","El mundo seguirá ahí cuando regreses.","Hoy busca lo simple: luz, agua, descanso.","No tienes que estar disponible para todos.","Estar tranquila también es avanzar.",
+"Ordena un rincón pequeño y siente alivio.","Siente tus pies en el suelo, solo eso.","Hoy la prioridad eres tú, de a poquito.","Hay descanso en lo repetido y lo conocido.","Cierra los ojos un momento aunque haya mucho por hacer.",
+"Recuéstate y mira un rato lo que pasa por dentro.","No hace falta resolver el mundo antes de cenar.","Un rato sin noticias es un regalo.","Quédate con lo que sí está bien hoy.","El corazón también necesita siestas.",
+"Hoy, calma con sabor a casa.","Que la tarde sea larga y la lista corta.","Pausa corta, resultado largo.","Nadie te está esperando ahora, respira.","Cuando todo corra, tú puedes caminar.",
+"El descanso también es trabajo bien hecho.","Tus hombros bajaron un centímetro, sigue.","Cobija, silencio y nada que demostrar.","Un domingo por dentro, aunque sea lunes.","Hoy no tienes que ser productiva, solo estar bien.",
+"Siente el aire entrar y salir.","Tu paz vale más que tener la razón.","Haz una cosa suave y llámala logro.","Respira antes de contestar, siempre.","No hay premio por correr; el descanso sí cuenta.",
+"Un ratito de nada hace maravillas.","Deja que las cosas esperen su turno.","Cuídate hoy como cuidas a quien quieres.","Vuelve despacio a lo que importa.","Que tu ritmo hoy sea el de una siesta larga.",
+"Dale a tu mente el mismo cariño que a tu cuerpo.","El ruido se va cuando dejas de alimentarlo.","Hay calma incluso en los días raros.","Respira por la nariz, suelta por la boca. Dos veces.","Hoy el plan es suave.",
+"Date un abrazo mental y sigue.","Lo urgente de verdad casi nunca grita.","Quédate quieta un minuto y escucha qué dice el cuerpo.","Hay un cielo grande afuera esperando que lo mires.","No tienes que hacer fuerza para estar bien.",
+"Deja que el día pase por ti, no a través de ti.","La noche también es buena consejera.","Cuando termines, descansa de verdad."
+);
+FRASES.humor.push(
+"Las siestas no se piden, se toman, como tú.","Dato clave: dormir es un deporte y tú vas por el oro.","Hoy el plan es no tener plan, lo tuyo.","Espontánea nivel experta, modo avanzado.","Aviso: se prohíbe cualquier problema antes de las diez.",
+"Si algo se complica, sé tú: improvisa con estilo.","Tu cama te extraña y tiene razón.","Pronóstico de hoy: soleado con posibilidad de siesta.","Tu energía hoy: modo gato, selectiva y elegante.","El día tiene pocas reglas, y tú las cumples a tu modo.",
+"Hoy me tocó mandarte un ramo; mañana veremos.","Se solicita sonrisa, entrega inmediata.","Los problemas de hoy se atenderán después de tu siesta.","Todo es mejor con un snack.","Hoy es un gran día para decir que sí a lo inesperado.",
+"Planes cancelados, mejor plan: cama.","Eres la prueba de que improvisar sale bien.","Dato inútil: los pulpos tienen tres corazones. Tú tienes uno, y sobra.","Hoy no te pido nada, salvo que te rías un poco.","Cuando dudes, duerme. Cuando despiertes, improvisa.",
+"Tu superpoder: dormir sin remordimiento.","El universo hoy anda de buen humor, aprovecha.","Si algo se cae, hazte la que lo planeaste.","Este ramo vino sin fecha de vencimiento.","Hoy aprende algo inútil y feliz.",
+"El día me pidió que te dijera: relájate, niña.","Aviso: los lunes también se cansan.","Que te sobren sonrisas y te falten excusas.","Si fueras app, serías de las que no piden actualización.","Tu estilo es único; el manual nunca existió.",
+"Hoy te toca elegir: dulce o más dulce.","Los malos días no tienen derecho a premios.","Hay quien madruga y hay quien florece tarde. Tú floreces.","Recuerda: nadie sabe lo que hace, solo lo hace con seguridad.","Mensaje oficial: hoy tienes licencia para ser chistosa.",
+"El mundo gira solo, puedes bajarte a descansar.","Tus ideas espontáneas son lo mejor del itinerario.","No hay horario para un buen antojo.","Si suena el despertador, es un malentendido.","Hoy sé amable con tu almohada: te lo agradecerá.",
+"Tus planes cambian como el clima y siempre salen bien.","Hoy todo lo que salga mal será anécdota.","Aviso importante: no se tolera la seriedad excesiva.","La vida es corta, la siesta no tanto.","Si no sabes qué hacer, haz algo ridículo.",
+"Los lunes pasan, tu buen humor se queda.","Hoy te toca elegir canción y bailarla mal.","Quedarse en casa es un plan válido.","Casi nadie duerme como tú: con convicción.","Un poco de caos nunca arruinó una buena historia.",
+"Hoy lo único exacto es tu sonrisa.","Declaro oficialmente que mereces un rato de nada.","Si te preguntan qué haces, responde: vivo.","Este ramo no se riega ni se marchita. Cómodo.","Los pendientes se acumulan por gusto, no por ti.",
+"Hoy puedes ser tan espontánea como quieras.","Aviso: tu risa causa buen ambiente a la redonda.","Tus decisiones de último minuto son arte.","Dormir también es un plan de acción.","La mañana es opcional; la tarde, mejor.",
+"Hoy el mundo pide un ratito de risa tonta.","Aún no inventan el problema que no resuelva una buena siesta.","Es oficial: hoy cualquier postre se vale.","Tu mejor idea suele aparecer con almohada.","Hay que confiar en los antojos, saben lo que hacen.",
+"Hoy va con colores raros, como tú.","El drama de hoy queda fuera, el chiste entra.","Mensaje urgente: no es urgente.","Haz algo sin sentido hoy. Sin explicar.","Tus caprichos tienen buen gusto.",
+"A veces la mejor respuesta es un meme.","Si la vida te da limones, haz la desentendida y pide pastel.","Hoy el lema: improvisar y comer algo rico.","No eres lenta, eres cinematográfica.","Nada como cambiar de planes a último minuto.",
+"Declaro este día libre de seriedad.","Si encuentras una cama, aprovéchala. Es una señal.","Tu capacidad de dormir es envidiable y la admiro.","Hoy cualquier excusa es buena para sonreír.","Lo bueno de no tener plan es que no se arruina.",
+"Un pastel no se come solo, pero tú ayudas.","Hoy se admiten risas fuera de lugar.","Mandaste el día a volar con tu buen humor.","Dato: los gatos duermen unas 16 horas. Tienes competencia.","Tu lado espontáneo es mi parte preferida del itinerario.",
+"Si alguien pregunta, hoy estás en 'descanso estratégico'.","Tu horario es una sugerencia, y está bien.","Un buen chiste arregla más que una reunión.","Hoy se prohíbe tomárselo todo tan en serio.","Los planes son para quienes no improvisan tan bien.",
+"Cuidado: este ramo puede causar sonrisas repentinas.","Hay días para producir y días para pasarla rico.","Hoy haz lo que te dé la gana, con responsabilidad.","Pausa técnica: recargando buen humor.","Quien duerme bien, vive mejor. Tú eres la prueba.",
+"Hoy toca hacerse la graciosa con estilo.","Se necesita un abrazo, urgente. Sin receta.","Los grandes planes empiezan con una siesta.","Tu actitud hoy: espontánea, con permiso de nadie.","El día pidió más risa y menos agenda.",
+"Hay que celebrar cualquier cosa. Hoy también cuenta.","Hoy descubres que lo imprevisto es lo mejor.","Misión de hoy: hacer algo sin motivo.","No necesitas razón para un buen helado.","Si te ríes de ti, ya ganaste.",
+"Aviso: cualquier prisa será ignorada amablemente.","Los mejores planes se hacen en pijama.","Fin del anuncio: sonríe, que ya vamos de salida."
+);
+FRASES.animo.push("Hoy lo vas a sacar adelante a tu manera.");
+FRASES.carino.push("Gracias por existir con tanta personalidad.");
+FRASES.calma.push("Respira, que nada de esto te alcanza ahora.");
+FRASES.humor.push("Este ramo es oficialmente tu excusa para sonreír.");
+(function () { const m = Math.min(...Object.values(FRASES).map(a => a.length)); for (const k in FRASES) FRASES[k].length = m; })();
